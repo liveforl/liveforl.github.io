@@ -1,6 +1,6 @@
 {
   "versionCode": 3,
   "versionName": "1.1.0",
-  "changelog": "1. 新增「版本信息」页：应用图标、版本号与检查更新入口。\n2. 支持从 GitHub Pages 读取更新清单，发现新版本后弹窗展示更新内容。\n3. 更新包下载到手机公共 Download 文件夹，并显示实时下载进度。\n4. 下载完成后按钮切换为「安装」，安装包被删除后自动恢复为「下载」。",
+  "changelog": "1. 新增「关于」页：应用图标、版本号、检查更新与官网入口。\n2. 官网入口使用系统浏览器打开 https://liveforl.github.io/。\n3. 支持从 GitHub Pages 读取更新清单，发现新版本后弹窗展示更新内容。\n4. 更新包下载到手机公共 Download 文件夹，并显示实时下载进度。\n5. 下载完成后按钮切换为「安装」，安装包被删除后自动恢复为「下载」。",
   "apkUrl": "https://liveforl.github.io/countrysim/downloads/CountrySimulator-1.1.0.apk"
 }
