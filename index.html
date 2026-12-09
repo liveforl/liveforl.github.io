@@ -90,17 +90,18 @@
     font-family:Georgia,serif;transform:rotate(10deg);pointer-events:none;user-select:none;
   }
   .phone{
-    position:relative;width:min(340px,74vw);aspect-ratio:9/22.4;
+    position:relative;width:min(390px,74vw);aspect-ratio:auto;
     padding:9px;border-radius:43px;
     background:linear-gradient(155deg,#2b204b,#0c0817 46%,#21163d);
     box-shadow:0 45px 100px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.13),0 0 70px rgba(109,74,255,.16);
-    transform:rotate(3.2deg);
+    transform:none;
   }
-  .phone::after{content:"";position:absolute;left:50%;top:15px;transform:translateX(-50%);width:88px;height:23px;border-radius:999px;background:#090610;z-index:3}
+  .phone::after{display:none}
   .screen{
-    position:relative;height:100%;overflow:hidden;border-radius:35px;background:#FAFAFC;
-    color:#111827;padding:37px 17px 18px;display:flex;flex-direction:column;
+    position:relative;height:auto;overflow:hidden;border-radius:35px;background:#0b0813;
+    color:#111827;padding:0;display:block;
   }
+  .shot{display:block;width:100%;height:auto}
   .statusbar{position:absolute;left:20px;right:20px;top:10px;display:flex;justify-content:space-between;color:#3b3648;font-size:8px;font-weight:700;letter-spacing:.08em}
   .gamehead{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:6px 2px 16px}
   .gamehead h3{margin:0;font-size:20px;letter-spacing:-.04em}
@@ -190,49 +191,14 @@
       <div class="crown-watermark">♛</div>
       <div class="phone">
         <div class="screen">
-          <div class="statusbar"><span>11:49</span><span>5G&nbsp; 88%</span></div>
-          <div class="gamehead">
-            <div><h3>1</h3><p>建国第 128 天</p></div>
-          </div>
-          <div class="clicker">
-            <div class="clicker-head"><b>点击国库，发展国家</b><span>自动 +8/秒</span></div>
-            <div class="coinwrap"><div class="coin">国</div></div>
-            <div class="tap">每次点击 +1 经济</div>
-            <div class="upgrade">提升点击 +1 · 50</div>
-          </div>
-          <div class="stats">
-            <div class="stat"><label>人口</label><b>1,286</b></div>
-            <div class="stat"><label>经济</label><b>642</b></div>
-            <div class="stat"><label>幸福度</label><b>78%</b><div class="bar"><i style="width:78%"></i></div></div>
-            <div class="stat"><label>环境</label><b>64%</b><div class="bar"><i style="width:64%"></i></div></div>
-            <div class="stat"><label>信用</label><b>71%</b><div class="bar"><i style="width:71%"></i></div></div>
-            <div class="stat"><label>领土</label><b>120%</b><div class="bar"><i style="width:60%"></i></div></div>
-          </div>
-          <div class="event-block">
-            <div class="section"><b>事件记录</b></div>
-            <div class="event"><span>第128天：科技突破，幸福度+10</span></div>
-          </div>
-          <div class="section"><b>国家建设</b></div>
-          <div class="builds">
-            <div class="build"><div class="badge market">集</div><div class="meta"><b>集市</b><span>已有 3 座 · 每座 +1/秒</span></div><div class="buy on">建造 40</div></div>
-            <div class="build"><div class="badge factory">厂</div><div class="meta"><b>工厂</b><span>已有 1 座 · 每座 +5/秒</span></div><div class="buy on">建造 170</div></div>
-            <div class="build"><div class="badge tech">研</div><div class="meta"><b>科技园</b><span>已有 0 座 · 每座 +28/秒</span></div><div class="buy">建造 800</div></div>
-            <div class="build"><div class="badge finance">金</div><div class="meta"><b>金融中心</b><span>已有 0 座 · 每座 +160/秒</span></div><div class="buy">建造 5000</div></div>
-          </div>
-          <div class="section" style="margin-top:8px"><b>国家行动</b></div>
-          <div class="actions">
-            <div class="action pos">发展经济</div><div class="action pos">改善环境</div>
-            <div class="action neu">人口政策</div><div class="action neg">增加税收</div>
-            <div class="action pos">社会福利</div><div class="action neg">军事扩张</div>
-          </div>
-          <div class="sheetline"></div>
+          <img class="shot" src="countrysim/app-v1.2.0.png" alt="国家管理模拟器 V1.2.0 实际游戏界面截图：点击国库、国家统计与建设列表" width="720" height="1440" loading="eager">
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <span>© 2026 国家管理模拟器</span>
+    <span>2026 国家管理模拟器</span>
     <span>国家管理模拟器 · V1.2.0</span>
   </footer>
 </div>
