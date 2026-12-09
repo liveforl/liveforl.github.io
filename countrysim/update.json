@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.0",
-  "changelog": "1. 新增「关于」页：应用图标、版本号、检查更新与官网入口。\n2. 官网入口使用系统浏览器打开 https://liveforl.github.io/。\n3. 支持从 GitHub Pages 读取更新清单，发现新版本后弹窗展示更新内容。\n4. 更新包下载到手机公共 Download 文件夹，并显示实时下载进度。\n5. 下载完成后按钮切换为「安装」，安装包被删除后自动恢复为「下载」。",
-  "apkUrl": "https://liveforl.github.io/countrysim/downloads/CountrySimulator-1.1.0.apk"
+  "versionCode": 4,
+  "versionName": "1.2.0",
+  "changelog": "1. 新增「点击国库」玩法：点击金币国徽获得经济，带 +N 浮字与触摸反馈。\n2. 新增 4 类建设设施：集市、工厂、科技园、金融中心，消耗经济并每秒自动生产。\n3. 新增点击效率升级，以及点击/建设相关成就。\n4. 支持离线自动收益（最多结算 8 小时），旧版 .liveforl 存档自动兼容。\n5. 保留 6 项政策行动、随机事件、10 秒日结、事件记录与 AES 加密存档。",
+  "apkUrl": "https://liveforl.github.io/countrysim/downloads/CountrySimulator-1.2.0.apk"
 }
